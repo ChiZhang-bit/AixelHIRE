@@ -1,0 +1,25 @@
+# Local datasets, checkpoints, and experiment outputs
+/dataset/
+/models/
+/artifacts/
+/results/
+/logs/
+
+# Python and native extensions
+__pycache__/
+*.py[cod]
+*.pyd
+*.so
+*.egg-info/
+build/
+dist/
+.pytest_cache/
+.venv/
+
+# Credentials and local settings
+.env
+.env.*
+!.env.example
+.vscode/
+.idea/
+.DS_Store

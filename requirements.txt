@@ -1,0 +1,11 @@
+numpy>=1.26
+pybind11>=2.11
+openai>=1.30
+PyYAML>=6.0
+requests>=2.31
+spacy>=3.7
+tiktoken>=0.7
+torch>=1.13
+transformers>=4.41
+bert-score>=0.3.13
+rouge-score>=0.1.2

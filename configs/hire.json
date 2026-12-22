@@ -1,0 +1,52 @@
+{
+  "seed": 42,
+  "representation": {
+    "embedding_model": "text-embedding-3-large",
+    "schema_model": "gpt-5.1",
+    "spacy_model": "en_core_web_sm",
+    "schema_dim": 1024,
+    "content_dim": 3072,
+    "schema_batch_size": 16,
+    "embedding_batch_size": 64,
+    "text_chunk_words": 220,
+    "text_overlap_words": 30
+  },
+  "index": {
+    "m_item": 8,
+    "m_block": 12,
+    "m_chunk": 20,
+    "gamma": 1.25,
+    "ef_construction": 128
+  },
+  "retrieval": {
+    "top_k": 5,
+    "ef_block": 32,
+    "ef_chunk": 128,
+    "chunk_candidate_multiplier": 4
+  },
+  "reranker": {
+    "base_model": "models/reranker_models/bge-reranker-v2-m3",
+    "epochs": 3,
+    "learning_rate": 0.00005,
+    "weight_decay": 0.01,
+    "warmup_ratio": 0.1,
+    "batch_size": 16,
+    "max_length": 8192,
+    "gradient_accumulation_steps": 1,
+    "hard_negatives": 4,
+    "random_negatives": 4,
+    "candidate_pool": 25,
+    "verification_threshold": 0.75,
+    "correction_expansion": 5
+  },
+  "reasoning": {
+    "backend": "openai",
+    "model": "gpt-5.1",
+    "temperature": 0.1,
+    "filter_threshold": 0.65
+  },
+  "evaluation": {
+    "hit_k": [3, 5],
+    "bertscore_model": "microsoft/deberta-xlarge-mnli"
+  }
+}
